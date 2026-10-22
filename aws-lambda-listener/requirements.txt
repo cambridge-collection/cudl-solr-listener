@@ -1,3 +1,4 @@
-boto3==1.43.18
+boto3==1.43.117
+certifi==2026.10.19
 requests==2.34.2
-urllib3==2.7.0
+urllib3==2.8.0
